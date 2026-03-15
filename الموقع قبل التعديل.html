@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>فندق Loving Homes للكلاب</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:#222;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:url("https://images.unsplash.com/photo-1548199973-03cce0bbc87b");
+height:350px;
+background-size:cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:30px;
+text-shadow:2px 2px 5px black;
+}
+
+.container{
+padding:40px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+.packages{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.package{
+background:white;
+padding:20px;
+border-radius:10px;
+width:250px;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+button{
+background:#ff9800;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+
+@media(max-width:700px){
+
+.packages{
+flex-direction:column;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>فندق Loving Homes للكلاب</h1>
+
+<nav>
+<a href="#">الرئيسية</a>
+<a href="#services">الخدمات</a>
+<a href="#packages">الحزم</a>
+<a href="#contact">اتصل بنا</a>
+</nav>
+
+</header>
+
+<div class="hero">
+أفضل رعاية فاخرة لكلبك
+</div>
+
+<div class="container">
+
+<h2 id="services">خدماتنا</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>حلاقة وتنظيف الكلاب</h3>
+<p>خدمات تنظيف وعناية احترافية للحيوانات الأليفة.</p>
+</div>
+
+<div class="card">
+<h3>رعاية بيطرية</h3>
+<p>خدمات بيطرية متوفرة على مدار 24 ساعة.</p>
+</div>
+
+<div class="card">
+<h3>مناطق لعب خارجية</h3>
+<p>مساحات آمنة وواسعة للعب الكلاب.</p>
+</div>
+
+<div class="card">
+<h3>تمشية الكلاب</h3>
+<p>نقوم بتمشية الكلاب يومياً في الطبيعة.</p>
+</div>
+
+</div>
+
+<h2 id="packages">الحزم المتوفرة</h2>
+
+<div class="packages">
+
+<div class="package">
+
+<h3>الحزمة المميزة</h3>
+
+<ul>
+<li>المشي 4 مرات يومياً</li>
+<li>مساحة عشب خاصة</li>
+<li>صور يومية للحيوان</li>
+<li>مكافآت خاصة</li>
+</ul>
+
+</div>
+
+<div class="package">
+
+<h3>الحزمة الكلاسيكية</h3>
+
+<ul>
+<li>المشي 3 مرات يومياً</li>
+<li>منطقة لعب داخلية</li>
+<li>منطقة استرخاء</li>
+<li>جلسة تنظيف</li>
+</ul>
+
+</div>
+
+<div class="package">
+
+<h3>حزمة اليوم الواحد</h3>
+
+<ul>
+<li>المشي مرتين يومياً</li>
+<li>منطقة لعب خارجية</li>
+<li>مسار رشاقة</li>
+<li>حفرة رمل للعب</li>
+</ul>
+
+</div>
+
+</div>
+
+<h2 id="contact">اتصل بنا</h2>
+
+<p>للحجز أو طلب حزمة مخصصة يرجى التواصل معنا.</p>
+
+<button onclick="showMessage()">
+إرسال طلب
+</button>
+
+</div>
+
+<footer>
+فندق Loving Homes للكلاب © 2026
+</footer>
+
+<script>
+
+function showMessage(){
+
+alert("شكراً لتواصلك معنا! سنقوم بالرد عليك قريباً.")
+
+}
+
+</script>
+
+</body>
+</html>
